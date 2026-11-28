@@ -24,6 +24,18 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".BluePillActivity"
+            android:exported="true"
+            android:label="Píldora Azul"
+            android:theme="@style/Theme.LAB14" />
+
+        <activity
+            android:name=".RedPillActivity"
+            android:exported="true"
+            android:label="Píldora Roja"
+            android:theme="@style/Theme.LAB14" />
+
         <receiver
             android:name=".SimpleWidget"
             android:exported="true">
